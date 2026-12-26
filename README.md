@@ -10,10 +10,8 @@ My minimal dotfiles.
 - bash
 - zsh
 - git
-- subversion
 - emacs
 - tmux
-- kubernetes
 
 ## Usage
 
